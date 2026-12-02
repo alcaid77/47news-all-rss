@@ -1,0 +1,5 @@
+
+requests==2.32.5
+beautifulsoup4==4.14.2
+feedparser==6.0.12
+feedgen==1.0.0
