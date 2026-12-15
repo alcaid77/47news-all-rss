@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>47NEWS RSS Generator</generator>
     <language>ja</language>
-    <lastBuildDate>Tue, 15 Dec 2026 10:13:16 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 11:53:02 +0000</lastBuildDate>
     <item>
       <title>「おたからや」に学ぶ、FC経営成功の秘訣 大畑典道オーナーと渡辺喜久男会長が本音で語る</title>
       <link>https://www.47news.jp/special/e-fran_05</link>
@@ -59,6 +59,13 @@
       <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>検察官から「覚悟しておけ」と… 盗難車買い取り、結果は無罪判決</title>
+      <link>https://www.47news.jp/15378097.html</link>
+      <description>盗難車であると知りながら車などを有償で譲り受けたなどとして、盗品等有償譲り受けの罪に問われた三重県鈴鹿市の会社役員の男性（36）に、静岡地裁（野々山優子裁判官）が無罪判決を言い渡していたことが14日 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15378097.html</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>高市首相、習主席と握手 G20第1セッション直前</title>
       <link>https://www.47news.jp/15379571.html</link>
       <description>【マイアミ共同】高市早苗首相が米南部マイアミで14日開幕した20カ国・地域首脳会議（G20サミット）の第1セッション直前、中国の習近平国家主席に歩み寄る場面があった。両首脳は握手を交わした。 会場 ...</description>
@@ -66,17 +73,10 @@
       <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>高市首相、習主席に哀悼の書簡 中国地震「被害の回復を祈念」</title>
-      <link>https://www.47news.jp/15379118.html</link>
-      <description>高市早苗首相は14日、中国北西部の甘粛省で発生した地震を受け、習近平国家主席と李強首相に対し、犠牲者への哀悼と被災者へのお見舞いを伝える書簡を発出した。「一人でも多くの方の救出、被害に遭われた方々の ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15379118.html</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>検察官から「覚悟しておけ」と… 盗難車買い取り、結果は無罪判決</title>
-      <link>https://www.47news.jp/15378097.html</link>
-      <description>盗難車であると知りながら車などを有償で譲り受けたなどとして、盗品等有償譲り受けの罪に問われた三重県鈴鹿市の会社役員の男性（36）に、静岡地裁（野々山優子裁判官）が無罪判決を言い渡していたことが14日 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15378097.html</guid>
+      <title>【独自】ホンダ、防衛装備納入辞退 小型ジェット、政府が打診</title>
+      <link>https://www.47news.jp/15382315.html</link>
+      <description>ホンダが、小型ビジネスジェット機「ホンダジェット」を防衛装備品として納入するよう政府に打診され、辞退していたことが15日、分かった。日本の「再軍事化」を警戒する中国が反発し、車やバイクの生産に必要な ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15382315.html</guid>
       <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
@@ -94,31 +94,129 @@
       <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>【速報】東京円下落、一時162円01銭</title>
-      <link>https://www.47news.jp/15383194.html</link>
-      <description>日銀によると、15日の東京外国為替市場で円相場は対ドルで ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15383194.html</guid>
+      <title>豪、マキタ現地法人を提訴 重傷事故の報告遅れ</title>
+      <link>https://www.47news.jp/15383668.html</link>
+      <description>【シドニー共同】オーストラリア競争消費者委員会は15日、電動工具大手マキタのオーストラリア法人が、マキタの製品に関連する消費者の重傷事故12件を法律で定められた期限内に報告しなかったとして、連邦裁判 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15383668.html</guid>
       <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>コーセー、顧客顔写真流出 不正アクセスで3千人分</title>
-      <link>https://www.47news.jp/15382847.html</link>
-      <description>化粧品大手のコーセーは15日、肌の状態の解析やアドバイスを提供する自社オンラインカウンセリングサービスが不正アクセスを受け、約3千人分の顧客の顔写真データが流出したと発表した。このほかに約5700件 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15382847.html</guid>
+      <title>【速報】菊池事件で検察に当初から否認の証拠を開示</title>
+      <link>https://www.47news.jp/15383692.html</link>
+      <description>ハンセン病患者とされた男性が隔離先の特別法廷で死刑判決を受け、執行された「菊池事件」の第4次再審請求審で新たに開示された証拠に、検察の取り調べに当初から否認していたとの記録があったことが15日、弁護 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15383692.html</guid>
       <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>為替相場 15日（日本時間18時）</title>
+      <title>ポスティング申請期間終了 今オフは佐藤ら3人移籍</title>
+      <link>https://www.47news.jp/15383681.html</link>
+      <description>プロ野球から海外フリーエージェント（FA）権を持たない選手が米大リーグに移籍するためのポスティングシステムが15日に申請期限を迎えた。今オフは3人が申請を行い、佐藤輝明外野手は阪神から、伊藤大海投手 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15383681.html</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>政府、与党に原潜巡り修正案提示 安保3文書「導入速やかに結論」</title>
+      <link>https://www.47news.jp/15382812.html</link>
+      <description>自民党と日本維新の会は15日、安全保障関連3文書改定に向けた実務者協議を国会内で開いた。政府は原子力潜水艦の記述に関し「原子力を使用する潜水艦（原子力動力潜水艦）の導入について検討の上、速やかに結論 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15382812.html</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>【速報】拉致被害者の兄蓮池透さんが死去、71歳</title>
+      <link>https://www.47news.jp/15383750.html</link>
+      <description>北朝鮮による拉致被害者蓮池薫さんの兄、透さんが15日午前、急性大動 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15383750.html</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>DeNA岡村会長、知事選検討 神奈川、連合が支援調整</title>
+      <link>https://www.47news.jp/15383751.html</link>
+      <description>IT大手ディー・エヌ・エー（DeNA）会長の岡村信悟氏（56）が、来春の神奈川県知事選に立候補を検討していることが15日、関係者への取材で分かった。出馬を決断した場合、連合神奈川や地元経済界の一部が ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15383751.html</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>定数削減、参院審議入りへ 野党の献金規制強化法案も</title>
+      <link>https://www.47news.jp/15383083.html</link>
+      <description>自民党の磯崎仁彦参院国対委員長と立憲民主党の斎藤嘉隆国対委員長は15日、国会内で会談し、自民、日本維新の会、国民民主3党が提出し、衆院を通過した衆院議員定数削減法案を参院特別委員会に付託、審議入りす ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15383083.html</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>内部調査に不正処理伝えず 福岡県室長、カタール出張</title>
+      <link>https://www.47news.jp/15382520.html</link>
+      <description>福岡県幹部の海外出張で不正な事務処理があった4件のうち、2025年5月のカタール訪問に携わったスポーツ局の仲谷隆造室長は15日、記者団の取材に応じ、県が海外出張総額を7月に発表した際の内部調査で、不 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15382520.html</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>【速報】税収格差是正、地方配分5割へ引き上げ有力</title>
+      <link>https://www.47news.jp/15383768.html</link>
+      <description>政府、与党は15日、地方税収が東京都に集中し、格差が生じている状況の是正に向け、対策を拡充する方針を固めた。地方に再配分するため法人事業税収から国が徴収する割合を、現行の約3割から5割台へ引き上げる ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15383768.html</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>パーク24社長、引責辞任 「タイムズ」の免許画像流出で</title>
+      <link>https://www.47news.jp/15383082.html</link>
+      <description>不正アクセスで免許証画像などが大量に流出したカーシェアリングサービス「タイムズカー」を展開するパーク24は15日、西川光一社長（62）が辞任する人事を発表した。来年1月28日付。後任となる実貴孝夫取 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15383082.html</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>東大卒「国会赤門会」設立 与野党議員、同窓組織</title>
+      <link>https://www.47news.jp/15383778.html</link>
+      <description>東大出身の与野党議員が15日、同窓組織「国会赤門会」の設立総会を国会内で開いた。会長に就いた茂木敏充外相は「東大の卒業生は個性の強い人が多く、あまり群れるのを好まない。結成は画期的だ」と述べた。親睦 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15383778.html</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>【速報】「通常の指揮系統で報告」 荒井陸上幕僚長</title>
+      <link>https://www.47news.jp/15383784.html</link>
+      <description>陸上自衛隊トップの荒井正芳(あらい・まさよし)陸上幕僚長は15日に記者会見し、3等陸尉の死亡に関し「格闘技イベント」とする当初報告について「部隊から格闘技を含む部外のイベントと上がってきた。通常の指揮 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15383784.html</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>多摩動物園でまたオオカミ脱走 園内で捕獲、けが人なし</title>
+      <link>https://www.47news.jp/15381780.html</link>
+      <description>15日午前11時半ごろ、東京都日野市の多摩動物公園でオオカミ1頭が展示場所から脱走しているのを職員が確認した。園によると、約1時間半後に飼育員が園内で捕獲した。来園客を避難させて臨時休園とした。けが ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15381780.html</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>財形貯蓄加入年齢、65歳未満に 非課税限度額引き上げも</title>
+      <link>https://www.47news.jp/15383826.html</link>
+      <description>厚生労働省は15日、利子が非課税となる財形貯蓄制度に加入できる年齢を、現行の55歳未満から65歳未満に引き上げる方針を固めた。550万円としている非課税限度額の引き上げも固まり、具体額の詰めの調整を ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15383826.html</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>育成年代の競技会を再編へ 日本陸連、U18大会は廃止</title>
+      <link>https://www.47news.jp/15383798.html</link>
+      <description>日本陸連は15日、東京都内で理事会を開き、育成年代の競技会を再編する方針を承認した。2028年は、U18（18歳未満）と同時開催していたU16（16歳未満）大会を単独で実施し、U18大会は廃止。29 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15383798.html</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>為替相場 15日（日本時間20時）</title>
       <link>https://www.47news.jp/15379196.html</link>
-      <description>19時現在 1ドル＝ 161円86銭～ 161円88銭 前日比 －0円22銭 1ユーロ＝ 1 ...</description>
+      <description>20時現在 1ドル＝ 161円87銭～ 161円89銭 前日比 －0円23銭 1ユーロ＝ 1 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15379196.html</guid>
       <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>FA加入の宗「全力プレーを」 背番号1、DeNA</title>
-      <link>https://www.47news.jp/15383176.html</link>
-      <description>オリックスから国内フリーエージェント（FA）権を行使してDeNAに加入した宗佑磨内野手が15日、横浜市で入団記者会見に臨み「全力プレー、勝利に対する執念を見せていきたい」と意気込んだ。契約は4年総額 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15383176.html</guid>
+      <title>3尉死亡で文民統制検証 防衛相「情報伝達に課題」</title>
+      <link>https://www.47news.jp/15383847.html</link>
+      <description>陸上自衛隊弘前駐屯地（青森県弘前市）の20代3等陸尉が9月、長野県松本市の山中で私的訓練に参加後に死亡した事件に関し、小泉進次郎防衛相は15日の記者会見で、格闘技イベントに参加したと当初聞いた際「イ ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15383847.html</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>法人事業税、地方配分5割が有力 現行の3割から引き上げ案</title>
+      <link>https://www.47news.jp/15383899.html</link>
+      <description>政府、与党は15日、地方税収が東京都に集中し、地方との間で格差が生じている状況の是正に向け、対策を拡充する方針を固めた。現行の是正策では、地方税の法人事業税の約3割を国が集めて国税化し、地方に再配分 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15383899.html</guid>
       <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
@@ -129,108 +227,10 @@
       <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>放火遺族「喪失感拭えない」 北新地事件5年控え会見</title>
-      <link>https://www.47news.jp/15383330.html</link>
-      <description>26人が犠牲となった大阪・北新地ビル放火殺人事件から5年を前に、「犯罪被害補償を求める会」が15日、大阪市内で記者会見を開いた。事件で夫を亡くした会員女性が「むなしさや喪失感は拭えない」と話した。 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15383330.html</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>12月の鶏卵価格、過去最高 年末年始に向け需要増</title>
-      <link>https://www.47news.jp/15383289.html</link>
-      <description>農林水産省が15日発表した食品価格動向調査によると、12月の鶏卵の平均価格はサイズ混合の10個入りパックで、前月に比べて3円高い314円だった。2003年の調査開始以来、過去最高となった。年末年始に ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15383289.html</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>井山裕太が天元奪還、二冠に 囲碁、一力遼は無冠後退</title>
-      <link>https://www.47news.jp/15383117.html</link>
-      <description>囲碁の第52期天元戦5番勝負の第5局は15日、徳島市で打たれ、挑戦者の井山裕太碁聖（37）が204手で一力遼天元（29）に白番中押し勝ちし、対戦成績3勝2敗で天元を奪還、碁聖と合わせ二冠となった。一 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15383117.html</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>「日本一豪華」な通勤車両 バタデン「天叢雲」運行へ</title>
-      <link>https://www.47news.jp/15383355.html</link>
-      <description>「バタデン」の愛称で知られるローカル鉄道「一畑電車」（島根県出雲市）は15日、新車両「天叢雲」の出発式を松江市の松江しんじ湖温泉駅で開いた。車体はメタリックシルバーで塗装。内装には木材をふんだんに使 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15383355.html</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>道新記者勾留延長に不服 弁護側申し立て、来年審理</title>
-      <link>https://www.47news.jp/15383359.html</link>
-      <description>【モスクワ共同】北海道新聞社は15日、ロシアに拘束されている今井裕紀記者（34）の勾留が来年3月13日まで延長されたことについて、弁護側が今月14日にモスクワ市裁判所に不服を申し立てたと明らかにした ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15383359.html</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ヤクルト山野、大幅増の8千万円 吉村は500万円減で更改</title>
-      <link>https://www.47news.jp/15383324.html</link>
-      <description>ヤクルトの山野太一投手が15日、東京都内で契約交渉し、今季2300万円の約3.5倍となる年俸8千万円でサインした。162回1/3を投げて規定投球回数をクリアし、自己最多の12勝、防御率2.33をマー ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15383324.html</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>静岡の元教諭に罰金50万円 祭りで女子高生盗撮未遂</title>
-      <link>https://www.47news.jp/15383366.html</link>
-      <description>名古屋市で6月に開かれた祭りで女子高校生を盗撮したなどとして、性的姿態撮影処罰法違反（撮影）などの疑いで愛知県警に逮捕された静岡県立島田商業高の元教諭の男性（52）について、名古屋区検は15日までに ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15383366.html</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>韓国、AI企業と出版社を仲介 対価支払いへ実験</title>
-      <link>https://www.47news.jp/15383055.html</link>
-      <description>【ソウル共同】生成AI（人工知能）が書籍を「学習」した場合に出版社や著者が正当な対価を受け取れるよう、韓国の出版業界団体がAI企業と出版社らを仲介するサイトの試験運用を開始した。対価は「書籍の定価の ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15383055.html</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>江戸城跡、世界遺産へ検討 東京都、来年度にも国提案</title>
-      <link>https://www.47news.jp/15383371.html</link>
-      <description>東京都が江戸城跡、江戸城外堀跡、常盤橋門跡を世界遺産登録の構成資産の候補とする方向で検討していることが15日、関係者への取材で分かった。都が目指している江戸文化の世界遺産登録に向けた動き。早ければ2 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15383371.html</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>日航国内線、「幼児」2歳未満に 手荷物は個数で管理</title>
-      <link>https://www.47news.jp/15383350.html</link>
-      <description>日航は15日、インバウンド（訪日客）需要の拡大や利用動向の変化を踏まえ、国内線で座席の購入が不要だった「幼児」の年齢を3歳未満から2歳未満に変更し、無料で預けることのできる手荷物を重さでなく個数で管 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15383350.html</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>蔵内前議長らのマッサージに公費 業務委託費水増し、返還求めず</title>
-      <link>https://www.47news.jp/15383377.html</link>
-      <description>福岡県議会の海外視察の不正支出問題に関し、2025年3月の韓国訪問の際に、蔵内勇夫前議長ら当時の自民党県議団幹部4人が受けたマッサージ代の一部を、議会事務局が旅行会社への業務委託費を水増しして支払っ ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15383377.html</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>自治体連携でインフラ管理 国交省、来年にも法案提出</title>
-      <link>https://www.47news.jp/15383365.html</link>
-      <description>国土交通省は15日、複数の市町村が連携してインフラを管理したり、道路や公園、河川など異なる分野の修繕をまとめて発注したりしやすくするため、法整備に乗り出す方針を決めた。来年の通常国会での関連法案提出 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15383365.html</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ルネサス、亀山工場を買収 シャープから850億円</title>
-      <link>https://www.47news.jp/15382972.html</link>
-      <description>半導体大手ルネサスエレクトロニクスは15日、シャープが中小型液晶パネルを生産していた亀山工場（三重県亀山市）の第2工場を850億円で買収する契約を結んだと発表した。人工知能（AI）の発展で需要が増し ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15382972.html</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>安田新社長「人に投資」 ホンダ・レーシング</title>
-      <link>https://www.47news.jp/15383403.html</link>
-      <description>来年1月に自動車のホンダ・レーシング（HRC）の社長に就任する安田啓一副社長は15日、東京都内で記者会見し「人への投資を惜しみなく行い、一人一人が持てる力を極限まで発揮できる強い組織づくりにまい進し ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15383403.html</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>パーク24社長、引責辞任 タイムズ免許画像流出で</title>
-      <link>https://www.47news.jp/15383082.html</link>
-      <description>不正アクセスで免許証画像などが大量流出したカーシェアリングサービス「タイムズカー」を展開するパーク24は15日、西川光一社長（62）が辞任する人事を発表した。来年1月28日付。後任の実貴孝夫取締役常 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15383082.html</guid>
+      <title>阪神、ハワイ優勝旅行に400人 球団初のセ・リーグ連覇</title>
+      <link>https://www.47news.jp/15383884.html</link>
+      <description>球団初のセ・リーグ連覇を成し遂げた阪神が15日、チャーター便で米ハワイへの優勝旅行に出発した。出発前に関西空港でセレモニーが行われ、藤川球児監督は「これだけを目指してレギュラーシーズン頑張ってきた。 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15383884.html</guid>
       <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
     </item>
   </channel>
