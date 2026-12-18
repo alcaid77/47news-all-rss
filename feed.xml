@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>47NEWS RSS Generator</generator>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 07:18:31 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 08:59:51 +0000</lastBuildDate>
     <item>
       <title>「おたからや」に学ぶ、FC経営成功の秘訣 大畑典道オーナーと渡辺喜久男会長が本音で語る</title>
       <link>https://www.47news.jp/special/e-fran_05</link>
@@ -59,10 +59,17 @@
       <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>SBI子会社が情報漏えい 不正アクセス、地銀影響</title>
-      <link>https://www.47news.jp/15394790.html</link>
-      <description>SBIホールディングス子会社のSBIネオバンキングシステム（東京）は17日、金融機関向けバンキングアプリのシステムが不正アクセスを受け、提供先の顧客の氏名やメールアドレスなどが漏えいしたと発表した。 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15394790.html</guid>
+      <title>日銀、政策金利1.5％へ 物価抑制、31年ぶり高水準</title>
+      <link>https://www.47news.jp/15393247.html</link>
+      <description>日銀は17日、金融政策決定会合を2日間の日程で始めた。物価が大きく上昇する恐れがあり、18日に政策金利を現行の1.25％程度から1.5％程度に引き上げることを決める方向で議論する。政策金利が1.5％ ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15393247.html</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>日銀、利上げ1.5％に 今年3回目、37年ぶり</title>
+      <link>https://www.47news.jp/15397117.html</link>
+      <description>日銀は18日、金融政策決定会合を開き、政策金利を現在の1.25％程度から1.5％程度に引き上げると決めた。利上げは今年3回目で、バブル期の1989年以来37年ぶりの速いペースとなる。物価上昇につなが ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15397117.html</guid>
       <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
@@ -80,13 +87,6 @@
       <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>日銀、政策金利1.5％へ 物価抑制、31年ぶり高水準</title>
-      <link>https://www.47news.jp/15393247.html</link>
-      <description>日銀は17日、金融政策決定会合を2日間の日程で始めた。物価が大きく上昇する恐れがあり、18日に政策金利を現行の1.25％程度から1.5％程度に引き上げることを決める方向で議論する。政策金利が1.5％ ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15393247.html</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>【独自】「ロシア兵器9割に日本部品」 ミサイルや無人機に転用</title>
       <link>https://www.47news.jp/14542276.html</link>
       <description>【キーウ共同】ウクライナのブラシウク大統領顧問は28日までに共同通信と単独会見し、ロシア軍がウクライナ侵攻で使用している巡航・弾道ミサイルと無人機の機種のうち「約9割に日本企業が製造した部品が含まれ ...</description>
@@ -94,143 +94,143 @@
       <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>【速報】東証終値、716円高</title>
-      <link>https://www.47news.jp/15398571.html</link>
-      <description>18日の東京株式市場の日経平均株価（225種）終値は、前日比 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15398571.html</guid>
+      <title>早川、1億円でサイン 楽天、左肩手術から復帰</title>
+      <link>https://www.47news.jp/15398250.html</link>
+      <description>楽天の早川隆久投手が18日、仙台市の球団事務所で契約更改交渉し、4千万円増の年俸1億円でサインした。昨年秋の左肩手術から復帰し、23試合で7勝10敗、防御率2.94。153回で自身2度目の規定投球回 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15398250.html</guid>
       <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>【速報】利上げ後も「緩和的な金融環境」と日銀総裁</title>
-      <link>https://www.47news.jp/15398573.html</link>
-      <description>日銀の植田総裁は記者会見で、今回の利上げ後も「緩和的な ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15398573.html</guid>
+      <title>「ふざけて」同僚に拳銃向ける 巡査長を容疑で書類送検、宮城</title>
+      <link>https://www.47news.jp/15398867.html</link>
+      <description>実弾入り拳銃の銃口を同僚の警察官に向けたとして、宮城県警は18日、銃刀法違反（加重所持）の疑いで、河北署の男性巡査長（43）を書類送検し、停職1カ月の懲戒処分とした。「ふざけてやった」と供述している ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15398867.html</guid>
       <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>【速報】「引き続き政策金利引き上げ」と日銀総裁</title>
-      <link>https://www.47news.jp/15398574.html</link>
-      <description>日銀の植田総裁は記者会見で「経済、物価情勢に応じて、 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15398574.html</guid>
+      <title>秋篠宮ご夫妻が式典出席 国連加盟70周年</title>
+      <link>https://www.47news.jp/15398249.html</link>
+      <description>秋篠宮ご夫妻は18日、東京都渋谷区の国連大学を訪れ、日本の国連加盟70周年記念式典に出席された。秋篠宮さまはあいさつで「これからも日本の人々が国連や関連機関と手を携えて、社会的、経済的に困難な状況に ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15398249.html</guid>
       <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>具志堅用高さんに栄誉賞 沖縄県、世界王者から50年</title>
-      <link>https://www.47news.jp/15398341.html</link>
-      <description>沖縄県は18日、県出身で初のプロボクシング世界王者となった具志堅用高さん（71）に、県民栄誉賞を授与すると発表した。古謝玄太知事は記者会見で「本土復帰から間もない当時の県民に、大きな感動と勇気、誇り ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15398341.html</guid>
+      <title>【速報】日経、広告料1.8億円過大請求</title>
+      <link>https://www.47news.jp/15398957.html</link>
+      <description>日本経済新聞社は18日、広告冊子の広告料を過大請求していた問題に関する外部弁護士の調査結果を公表した。 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15398957.html</guid>
       <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>東証続伸、716円高 米国株高の流れ引き継ぐ</title>
-      <link>https://www.47news.jp/15398585.html</link>
-      <description>18日の東京株式市場の日経平均株価（225種）は続伸した。人工知能（AI）ビジネスの先行き不透明感が後退し、米国市場で主要株価指数がそろって大幅高となった流れを引き継いだ。 終値は前日比716円3 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15398585.html</guid>
+      <title>秋篠宮さま科学賞表彰式に 中高生対象</title>
+      <link>https://www.47news.jp/15398896.html</link>
+      <description>秋篠宮さまは18日、東京都江東区の東京国際交流館を訪れ、中高生を対象とした「日本学生科学賞」の表彰式に出席された。70回の節目の式典で「受賞を一つの契機として、さらに充実した研究を進め、今後世界的に ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15398896.html</guid>
       <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>【速報】墜落機の訓練生、単発機で125時間訓練</title>
-      <link>https://www.47news.jp/15398594.html</link>
-      <description>本田航空によると、愛媛県沖に墜落した小型機に搭乗していた訓練生は、エンジンが1基の「単発機」で約125時間の訓練を終え、エンジンが2基ある「双発機」の課程に進んでいた。事故時の操縦者は分かっていない ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15398594.html</guid>
+      <title>【速報】全トヨタ労連が7年ぶりに具体的なベア目標</title>
+      <link>https://www.47news.jp/15398985.html</link>
+      <description>全トヨタ労働組合連合会が2027年春闘で、ベースアップ相当分に関する加盟労組の要求目標を7年ぶりに具体的に掲げる方針を固めたことが18日分かった。物価上昇率に上乗せする「2.5％プラスα」を示し、金 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15398985.html</guid>
       <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>【速報】利上げ「毎回の会合で判断」と日銀総裁</title>
-      <link>https://www.47news.jp/15398624.html</link>
-      <description>日銀の植田総裁は記者会見で、今後の利上げについて「毎回の会合で、経 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15398624.html</guid>
+      <title>関東甲信21日にかけ大雪か 交通障害に警戒を、気象庁</title>
+      <link>https://www.47news.jp/15398978.html</link>
+      <description>関東甲信の山沿いを中心に20～21日にかけて大雪になる恐れがあるとして、気象庁は18日、積雪や路面凍結による交通障害などに警戒を呼びかけた。低気圧が日本の南を北東寄りに進み、冷たい空気が流れ込むこと ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15398978.html</guid>
       <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>【速報】中道、10月に続き交付金5.8億円受領</title>
-      <link>https://www.47news.jp/15398625.html</link>
-      <description>総務省は18日、2026年の政党交付金の第4回分を各党に支給した。9月に党が分裂し衆院 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15398625.html</guid>
+      <title>元税務署事務官を在宅起訴 税務調査で書類偽造の罪</title>
+      <link>https://www.47news.jp/15398990.html</link>
+      <description>東京地検特捜部は18日、税務調査に関し対象者名義の書類を偽造したとして、有印私文書偽造・同行使の罪で、東京都内の税務署勤務だった金沢樹元財務事務官（24）＝千葉県市川市＝を在宅起訴した。東京国税局に ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15398990.html</guid>
       <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>天皇ご一家の海鈴（まりん）です 9月に保護犬、陛下撮影</title>
-      <link>https://www.47news.jp/15398281.html</link>
-      <description>宮内庁は18日、天皇ご一家が9月に引き取った保護犬「海鈴（まりん）」の写真を公開した。天皇陛下が皇居・御所で撮影された。日本犬の雑種の雌で、生後5カ月のときに動物病院から紹介されて迎え入れた。白に所 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15398281.html</guid>
+      <title>日本ハム有原「責任を感じる」 現状維持5億円で更改、今季7勝</title>
+      <link>https://www.47news.jp/15398885.html</link>
+      <description>日本ハムの有原航平投手が18日、エスコンフィールド北海道で契約更改交渉に臨み、現状維持の年俸5億円でサインした。6シーズンぶりに復帰した今季は7勝（9敗）にとどまり、チームも3位。「僕がしっかりして ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15398885.html</guid>
       <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>巨人移籍の小森「レギュラーを」 野手、現役ドラフトで楽天から</title>
-      <link>https://www.47news.jp/15398635.html</link>
-      <description>現役ドラフトで楽天から巨人に移籍した小森が18日、東京都内で記者会見し「小さい時からずっとテレビで見てきた球団。ここでプレーできるという、うれしい気持ち」と笑顔で語った。背番号は63。 23歳で俊 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15398635.html</guid>
+      <title>事務局元3幹部不正認める 福岡百条委、1月に知事証人尋問</title>
+      <link>https://www.47news.jp/15399103.html</link>
+      <description>福岡県議会事務局で法律問題を担当する「法務監」を務めた安武弘光氏ら事務局元幹部3人は18日、高額な海外視察の不正支出問題を巡る調査特別委員会（百条委員会）の証人尋問で、いずれも不正を行っていたことを ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15399103.html</guid>
       <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>【速報】同僚に拳銃向けた疑い、巡査長を書類送検</title>
-      <link>https://www.47news.jp/15398637.html</link>
-      <description>同僚の警察官に拳銃の銃口を向けたとして、宮城県警は18日、銃刀法違反の疑いで、河北署の男性巡査長 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15398637.html</guid>
+      <title>甲斐野、2億2千万円の3年契約 将来的なメジャー挑戦も</title>
+      <link>https://www.47news.jp/15398864.html</link>
+      <description>西武の甲斐野央投手が18日、埼玉県所沢市の球団事務所で契約交渉に臨み、6800万円から3倍超となる年俸2億2千万円で3年契約を結んだ。2028年終了時に球団と合意した成績をクリアすれば米大リーグに挑 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15398864.html</guid>
       <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>DeNA度会6700万円で更改 3200万円増</title>
-      <link>https://www.47news.jp/15398638.html</link>
-      <description>DeNAの度会隆輝外野手が18日、横浜スタジアムで契約交渉し、3200万円増の年俸6700万円でサインした。3年目で初めてベストナインとゴールデングラブ賞に輝くなど飛躍し「シーズンを通して、やれるこ ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15398638.html</guid>
+      <title>【速報】日本語教育112億円で調整、来年度予算</title>
+      <link>https://www.47news.jp/15399111.html</link>
+      <description>文部科学省が2027年度予算案で、日本語教育支援の総合パッケージに112億円を計上する方向で最終調整していることが18日、関係者への取材で分かった。来日直後の子どもたちが通う初期日本語指導教室の支援 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15399111.html</guid>
       <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>地震被災イオンの仮設店オープン 熊本、買い物の住民ら喜び</title>
-      <link>https://www.47news.jp/15398634.html</link>
-      <description>7月の熊本地震で被災し、休業が続く「イオンモール宇城」（熊本県宇城市）の敷地内に18日、食品や日用品を販売する仮設店舗がオープンした。市によると、地震後はスーパーなどの休業が相次ぎ、生鮮食品の購入が ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15398634.html</guid>
+      <title>首相、熊本地震の復興激励 JA幹部らに「頑張って」</title>
+      <link>https://www.47news.jp/15399123.html</link>
+      <description>高市早苗首相は18日、7月の熊本地震で被災した熊本県の農業協同組合（JA）幹部や県のPRキャラクター「くまモン」と官邸で面会した。復興に向けた取り組みを聞き「大変だと思うが頑張ってほしい」と激励した ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15399123.html</guid>
       <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>【速報】利上げは「適切なペース」と日銀総裁</title>
-      <link>https://www.47news.jp/15398644.html</link>
-      <description>日銀の植田総裁は会見で、これまでの利上げについて「適切なペースで利上げをしてきた」との認識を ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15398644.html</guid>
+      <title>「便利やでぇ」関西弁の人型ロボ エディオン、英語も使えるんやで</title>
+      <link>https://www.47news.jp/15399125.html</link>
+      <description>家電量販大手のエディオンは18日、なんば本店（大阪市）で、関西弁で店内の案内や商品の説明をする人型ロボット「ヒューマノイド」を公開した。日本語に加え、英語と中国語にも対応。19日から2体導入し、来店 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15399125.html</guid>
       <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>【速報】革新的新薬の価格高く設定へ制度見直し</title>
-      <link>https://www.47news.jp/15398755.html</link>
-      <description>政府は18日、薬価の2027年度改定で、革新的な新薬の価格をより高く設定できるよう制 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15398755.html</guid>
+      <title>【速報】佐賀県と唐津市への賠償命令は1400万円</title>
+      <link>https://www.47news.jp/15399126.html</link>
+      <description>佐賀県唐津市の県道で松と車の衝突によって起きた小学5年男児の死亡事故を巡る訴訟で、18日の佐賀地裁判決は、県道管理の瑕疵があった県の責任に加え、樹木伐採申請を放置した市の責任を認めた。賠償命令額は計 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15399126.html</guid>
       <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>警察署統合で対応力強化へ 警視庁、匿流や災害念頭</title>
-      <link>https://www.47news.jp/15398636.html</link>
-      <description>警視庁は18日、東京都内にある102の警察署のうち、14署を7署に統合すると明らかにした。多発する匿名・流動型犯罪グループ（匿流）が絡む事件や大規模災害などを念頭に、集中的な人員配置で捜査や警備の対 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15398636.html</guid>
+      <title>【速報】コメ5キロ2734円、4週ぶり値上がり</title>
+      <link>https://www.47news.jp/15399156.html</link>
+      <description>農林水産省は18日、全国約千店舗のスーパーで7～13日に販売したコメ5キロの平均価格 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15399156.html</guid>
       <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>為替相場 18日（日本時間16時）</title>
-      <link>https://www.47news.jp/15395143.html</link>
-      <description>16時現在 1ドル＝ 161円14銭～ 161円15銭 前日比 ＋1円02銭 1ユーロ＝ 1 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15395143.html</guid>
+      <title>【速報】愛媛沖墜落 機体回収へ 乗員3人死亡 事故1週間</title>
+      <link>https://www.47news.jp/15399161.html</link>
+      <description>大分空港を離陸した本田航空(埼玉)の小型機が愛媛県沖に墜落した事故から18日で1週間となった。同社が手配したサルベージ会社による引き揚げ作業が続行。機体の回収を急ぐ。機内からは17日に乗員3人が見つか ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15399161.html</guid>
       <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>【速報】訓練主催の阿部容疑者送検 陸自 3尉死亡事件</title>
-      <link>https://www.47news.jp/15398756.html</link>
-      <description>陸上自衛隊の3等陸尉が9月、長野県松本市の山中での私的「訓練」に参加した後、死亡した事件で長野県警は18日、訓練を主催したとみられ、傷害の疑いで逮捕された陸自OBの会社役員阿部亮容疑者(35)や板妻駐 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15398756.html</guid>
+      <title>新米11月卸値43％下落 在庫過多で低調取引続く</title>
+      <link>https://www.47news.jp/15399124.html</link>
+      <description>農林水産省は18日、農業協同組合（JA）などの集荷業者と卸売業者が新米である2026年産を売買した11月の「相対取引価格」が、全銘柄平均で玄米60キロ当たり2万803円になったと発表した。前年同月と ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15399124.html</guid>
       <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>福島・南会津が電子投票条例可決 来春の町議選から導入</title>
-      <link>https://www.47news.jp/15398762.html</link>
-      <description>福島県南会津町議会は18日、町長選と町議選でタブレット端末による電子投票を実施する条例を全会一致で可決した。疑問票や無効票を減らし、開票時間を短縮する狙い。来春の統一地方選で予定する町議選から導入す ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15398762.html</guid>
+      <title>磐越道バス事故で起訴 過失致死傷罪、運転の男</title>
+      <link>https://www.47news.jp/15399180.html</link>
+      <description>福島県郡山市の磐越自動車道で今年5月、北越高（新潟市）の男子生徒1人が死亡したマイクロバス事故で、福島地検郡山支部は18日、自動車運転処罰法違反（過失運転致死傷）の罪で、バスを運転していた新潟県胎内 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15399180.html</guid>
       <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>【速報】利上げ影響「注意深く見る」と日銀総裁</title>
-      <link>https://www.47news.jp/15398772.html</link>
-      <description>日銀の植田総裁は会見で中小企業の一部では、金利上昇の影響を指摘する声があるとし「 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15398772.html</guid>
+      <title>国内4％減、中国便は好調 年末年始の航空各社予約</title>
+      <link>https://www.47news.jp/15399184.html</link>
+      <description>航空各社は18日、年末年始期間（25日～2027年1月3日）の予約状況を公表した。前年度に比べ、国内線は304万6千人で4％減、国際線は65万8千人で1％増えた。長期休暇を取りにくい曜日の並びで、需 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15399184.html</guid>
       <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
     </item>
   </channel>
