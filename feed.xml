@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>47NEWS RSS Generator</generator>
     <language>ja</language>
-    <lastBuildDate>Mon, 21 Dec 2026 16:58:09 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 19:00:22 +0000</lastBuildDate>
     <item>
       <title>「おたからや」に学ぶ、FC経営成功の秘訣 大畑典道オーナーと渡辺喜久男会長が本音で語る</title>
       <link>https://www.47news.jp/special/e-fran_05</link>
@@ -66,10 +66,10 @@
       <pubDate>Mon, 21 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>損保ジャパン、顧客情報流出か 最大2757万件</title>
-      <link>https://www.47news.jp/15412143.html</link>
-      <description>損害保険ジャパンは21日、委託先が不正アクセスを受け、証券情報や契約者名といった顧客情報が最大約2757万件流出した可能性があると発表した。銀行口座番号やクレジットカード番号などの漏えいに加え、現時 ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15412143.html</guid>
+      <title>カード暗証番号が流出した可能性 三井住友信託、850件</title>
+      <link>https://www.47news.jp/15412803.html</link>
+      <description>三井住友信託銀行は21日、顧客向けシステムが不正アクセスを受け、確定拠出年金関連で約360万件、積立貯蓄関連で約17万件の顧客情報が漏えいした可能性があると発表した。積立貯蓄関連のうち850件で、キ ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15412803.html</guid>
       <pubDate>Mon, 21 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
@@ -80,10 +80,10 @@
       <pubDate>Mon, 21 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>カード暗証番号が流出した可能性 三井住友信託、850件</title>
-      <link>https://www.47news.jp/15412803.html</link>
-      <description>三井住友信託銀行は21日、顧客向けシステムが不正アクセスを受け、確定拠出年金関連で約360万件、積立貯蓄関連で約17万件の顧客情報が漏えいした可能性があると発表した。積立貯蓄関連のうち850件で、キ ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15412803.html</guid>
+      <title>カード暗証番号流出の恐れ 企業の情報漏えい相次ぐ</title>
+      <link>https://www.47news.jp/15413367.html</link>
+      <description>不正アクセスを受けた企業による情報漏えい関連の発表が21日、相次いだ。三井住友信託銀行は確定拠出年金関連で約360万件、積立貯蓄関連で約17万件の顧客情報が漏えいした可能性があると公表。積立貯蓄関連 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15413367.html</guid>
       <pubDate>Mon, 21 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
@@ -91,20 +91,6 @@
       <link>https://www.47news.jp/15412241.html</link>
       <description>陸上自衛隊の3等陸尉が私的「訓練」参加後に死亡した事件で、小泉進次郎防衛相への3回にわたる報告メールが21日判明した。死亡3日後の9月27日に送られた2回目のメールで、全身に無数のあざがあるとの司法 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15412241.html</guid>
-      <pubDate>Mon, 21 Dec 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>勤務間休息、義務付け検討 過重労働防止へ、厚労省提案</title>
-      <link>https://www.47news.jp/15412230.html</link>
-      <description>過重労働を防ぐために終業から始業まで一定の休息を設ける「勤務間インターバル」の導入について、厚生労働省は21日、労働時間等設定改善法で企業に措置を義務付ける案を労働政策審議会の分科会に示した。現在は ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15412230.html</guid>
-      <pubDate>Mon, 21 Dec 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>【速報】政府、27年度予算案150兆円視野</title>
-      <link>https://www.47news.jp/15413622.html</link>
-      <description>政府が2027年度予算案の一般会計の歳出（支出）総額に関し、150兆円超を視野に調整している ...</description>
-      <guid isPermaLink="false">https://www.47news.jp/15413622.html</guid>
       <pubDate>Mon, 21 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
@@ -227,10 +213,24 @@
       <pubDate>Mon, 21 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>為替相場 22日（日本時間 1時）</title>
+      <title>為替相場 22日（日本時間 2時）</title>
       <link>https://www.47news.jp/15408719.html</link>
-      <description>1時現在 1ドル＝ 161円70銭～ 161円71銭 前日比 ＋0円03銭 1ユーロ＝ 1 ...</description>
+      <description>2時現在 1ドル＝ 161円66銭～ 161円67銭 前日比 ＋0円07銭 1ユーロ＝ 1 ...</description>
       <guid isPermaLink="false">https://www.47news.jp/15408719.html</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>為替相場 22日（日本時間 3時）</title>
+      <link>https://www.47news.jp/15413826.html</link>
+      <description>3時現在 1ドル＝ 161円62銭～ 161円63銭 前日比 ＋0円11銭 1ユーロ＝ 1 ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15413826.html</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>引退の小林悠、川崎のコーチへ 今季はトップチームで指導</title>
+      <link>https://www.47news.jp/15413825.html</link>
+      <description>J1川崎が、現役を引退する元日本代表FW小林悠（39）をコーチングスタッフに加える方針であることが21日、関係者への取材で分かった。小林は19日に現役として最後の試合を終え、今季の残り期間はトップチ ...</description>
+      <guid isPermaLink="false">https://www.47news.jp/15413825.html</guid>
       <pubDate>Mon, 21 Dec 2026 15:00:00 +0000</pubDate>
     </item>
   </channel>
